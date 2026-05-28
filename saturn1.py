@@ -1,3 +1,4 @@
 satun has many mooon 
-aryan
-git is my tool
+aman git guid
+github is bast for git 
+
